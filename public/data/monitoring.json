@@ -1,6 +1,297 @@
 {
   "reports": [
     {
+      "id": "report-d9779de2-9b88-4434-a8be-e414fba015d5",
+      "startedAt": "2027-01-02T11:40:20Z",
+      "completedAt": "2027-01-02T11:40:34Z",
+      "status": "Partial",
+      "results": [
+        {
+          "companyId": "composio",
+          "status": "Content changed",
+          "url": "https://composio.dev/blog",
+          "summary": "Shubham Mehta·Dec 10, 2026\nJayesh Sharma·Nov 30, 2026\nKaran Vaidya·Dec 23, 2026\nTridhatri Vallamkondu·Dec 8, 2026\nBrendan O'Leary·Nov 23, 2026\nComposio·Nov 5, 2026\nComposio·Nov 3, 2026\nComposio·Oct 26, 2026",
+          "before": "Shubham Mehta·Dec 10\nJayesh Sharma·Nov 30\nKaran Vaidya·Dec 23\nTridhatri Vallamkondu·Dec 8\nBrendan O'Leary·Nov 23",
+          "checkedAt": "2027-01-02T11:40:20Z"
+        },
+        {
+          "companyId": "emergent",
+          "status": "No change",
+          "url": "https://emergent.sh/blog",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:20Z"
+        },
+        {
+          "companyId": "kula",
+          "status": "No change",
+          "url": "https://www.kula.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:20Z"
+        },
+        {
+          "companyId": "confido",
+          "status": "No change",
+          "url": "https://www.confido.health/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "runable",
+          "status": "Content changed",
+          "url": "https://runable.com/careers",
+          "summary": "We’re not making another place to chat with AI. We’re making the place work gets finished, in person from Bangalore.\nMake the impossible feel like a first draft. We turn intent into work people can actually use.\nCare about the last ten percent. The finish is the product, not a handoff to someone else.\nSmall enough to know every pixel matters. Direct ownership, sharp feedback, generous collaboration.\nOpen roles in Bangalore\nWork directly with customers, build and ship the systems they need, and turn successful deployments into repeat use, revenue, and a better core product.\nOwn the systems that make Runable trustworthy and accountable: billing, authentication, permissions, audit trails, compliance evidence, and useful logging.\nBuild the services customers run through Runable: provision, operate, and improve domains, email, phone, advertising, and the integrations behind them.\nOwn the platform behind our agents, cloud computers, and GPU inference: reliability, latency, isolation, and the cost of every useful outcome.\nOwn payment experiences from customer problem to production: safe money movement through financial partners, useful agent actions, and revenue that lasts.\nOwn security f",
+          "before": "Careers at Runable\nWe have raised $21M to help grow your business\n9 open positions across Bangalore.\nAll locationsBangalore\nAll departmentsEngineeringDesignGrowth\nBangalore, On-site\nWe're not making another place to chat with AI. We're making the place work gets finished.\nBuilding now, from Bangalore\nMake the impossible feel like a first draft.\nWe turn intent into work people can actually use.\nCare about the last ten percent.\nThe finish is the product, not a handoff to someone else.\nSmall enough to know every pixel matters.\nDirect ownership, sharp feedback, generous collaboration.\nWork on the tools that help people turn ideas into finished work.\nWe are building a general AI agent that turns intent into completed work across apps, documents, websites, presentations, and media.\nOur operating principles\nWe don't hand off work we haven't watched work. Say what you observed, and say what you left untested.\nSay what you didn't do\nProductDesignEngineeringResearchAgentsWebMotionGrowthPlatformSystemsCreativeInfrastructureVideoDocsSlidesFoundersOperationsQualityCommunityYou\nWant to build with us?\nWe're a small, multidisciplinary team building the place where ambitious work gets finished.\nKno",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "rapid-claims",
+          "status": "No change",
+          "url": "https://www.rapidclaims.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "bytebeam",
+          "status": "No change",
+          "url": "https://www.bytebeam.io/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "spendflo",
+          "status": "No change",
+          "url": "https://www.spendflo.com/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "thesys",
+          "status": "No change",
+          "url": "https://www.thesys.dev/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "zipy",
+          "status": "No change",
+          "url": "https://www.zipy.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "scalekit",
+          "status": "No change",
+          "url": "https://www.scalekit.com/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "spry-therapeutics",
+          "status": "Failed",
+          "url": "https://www.sprypt.com/",
+          "summary": "Website redirected outside its company domain; review the source manually",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "wispr-flow",
+          "status": "No change",
+          "url": "https://wisprflow.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "metaforms",
+          "status": "No change",
+          "url": "https://www.metaforms.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "protecto",
+          "status": "No change",
+          "url": "https://www.protecto.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "securden",
+          "status": "No change",
+          "url": "https://www.securden.com/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "revenue-hero",
+          "status": "No change",
+          "url": "https://www.revenuehero.io/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "hunar",
+          "status": "No change",
+          "url": "https://hunar.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "hivel",
+          "status": "No change",
+          "url": "https://www.hivel.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:21Z"
+        },
+        {
+          "companyId": "rocket",
+          "status": "Content changed",
+          "url": "https://www.rocket.new/",
+          "summary": "Rocket.new has ceased operations\nWe regret to inform you that Rocket.new is closing its business operations, effective 31 December 2026.\nTo our customers, partners, employees and stakeholders: thank you for the trust and support you have given us throughout our journey.\nWe understand that this closure affects people who relied on us, and we apologise for the inconvenience it causes.\nFor any questions, please write to support@rocket.new.\nWe wish every one of you the very best.",
+          "before": "Rocket | AI App Builder & Vibe Solutioning Platform\n1.5 million people have tried Rocket across 180 countries.\nMost AI tools help you build faster.\nNone of them tell you what to build.\nOr how to win after you build.\nRocket is the world's first Vibe Solutioning platform.\nResearch the market. Decide what to build. Ship it. Watch what your\ncompetition does next. One system. One shared context.\nThree capabilities. One system. One shared context.\nStart anywhere- Rocket carries everything you already know into your next step.\nDescribe any market problem, decision, or opportunity. Rocket returns research, evidence, and a clear recommendation. Ready to present, ready to build from.\nPRD and product direction\nRegulatory research\nfrom first prompt.\nBuild with your natural language prompt or from the full context of your decisions- no re-explaining, no starting over. Staging and production environment, one-click deploy.\nKnow what your competition just did.\nA competitor just moved. Changed pricing. Shifted messaging. Launched something. Rocket saw it, connected it, and already knows what it means for you.\nContinuous monitoring\nExplore Intelligence\nPick your starting point.\nRocket connects the r",
+          "checkedAt": "2027-01-02T11:40:22Z"
+        },
+        {
+          "companyId": "architect-labs",
+          "status": "Failed",
+          "url": "https://architectchips.com/",
+          "summary": "No readable public page text; the source may require JavaScript or sign-in",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:22Z"
+        },
+        {
+          "companyId": "capitol",
+          "status": "No change",
+          "url": "https://www.capitol.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:22Z"
+        },
+        {
+          "companyId": "chaotix-ai",
+          "status": "No change",
+          "url": "https://chaotix.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:22Z"
+        },
+        {
+          "companyId": "coreworks",
+          "status": "Failed",
+          "url": "https://www.coreworks.ai/",
+          "summary": "Website redirected outside its company domain; review the source manually",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:22Z"
+        },
+        {
+          "companyId": "dreamteam",
+          "status": "Failed",
+          "url": "https://dreamteam.co/",
+          "summary": "Website redirected outside its company domain; review the source manually",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:23Z"
+        },
+        {
+          "companyId": "gibran",
+          "status": "No change",
+          "url": "https://gibran.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:23Z"
+        },
+        {
+          "companyId": "jhana",
+          "status": "No change",
+          "url": "https://jhana.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:23Z"
+        },
+        {
+          "companyId": "nex",
+          "status": "No change",
+          "url": "https://nex.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:23Z"
+        },
+        {
+          "companyId": "optexity",
+          "status": "No change",
+          "url": "https://optexity.com/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:23Z"
+        },
+        {
+          "companyId": "presentations-ai",
+          "status": "No change",
+          "url": "https://www.presentations.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:23Z"
+        },
+        {
+          "companyId": "privado",
+          "status": "No change",
+          "url": "https://www.privado.ai/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:24Z"
+        },
+        {
+          "companyId": "sentra",
+          "status": "Content changed",
+          "url": "https://www.sentra.app/",
+          "summary": "Customer storyHow Lenskart found $860K its reports missed→\nThe AI that knows your company, understands it, and acts before anyone asks.\nSentra is proactive memory. It understands every system, call and conversation, brings each person the revenue, spend and risk hiding between them, and fixes it once they say yes.\nBook a demoTake the 2-minute tour\nConnect on Monday. See what it found by Friday.\nHomeMBDOShared with 2\nOvernight: 1.2M changes across 214 systems\nGood morning, Sarah.\nAsk Sentra anything, or give it a job\nZendesknow4 Sev-1 tickets open for 12 days\nWhatsApp · Raj, Initech2mWe're reviewing alternatives before the renewal\n01RemembersEvery system, call and conversation\n02UnderstandsHow the facts connect across teams\n03Speaks firstTo the right person, before anyone asks\n04ActsOnce someone says yes\nExplore it yourself→\nThe money nobody thought to ask about. In every system you already run.\nClose the revenue your own systems are blocking. Sentra joins ERP, CRM, HR and email to find deals stuck between teams.\nSituation · raised unaskedA $1.8M expansion can't book$1.8Mexpansion unblocked\nSAP S/4HANA · Credit mgmt · 40021Umbrella Corp on credit block since Sep 3, nothing overdue\nS",
+          "before": "forget. But Sentra\nSentra is the managed organization memory: every meeting, message, document, line of code, and deal compiled into permissioned context for your teams and AI agents.\nBuilt from years of research at MIT and Caltech\nYour knowledge is scattered among ten tools. And no human or agent can reason across them.\nHumans can't connect the dots.\nDecisions are made in a meeting, changed in a Slack thread, and lost by Friday. When context lives in silos, the smartest people waste hours hunting for the why behind the what.\nAI can't reason across tools.\nStandard AI can retrieve a document, but it can't follow a decision from a Zoom call to a Slack thread to a Jira ticket, creating hallucinations and half-answers.\nAnd you pay the coordination tax.\nAI agents re-read massive chunks of your company on every prompt just to try and find context, creating token bloat.\nSentra listens to how your company actually works, across meetings, Slack, email, code, and deals, and captures it as it happens.\nAcross every team and tool.\nAuthorize sources at the admin level for Slack, Gmail, Drive, GitHub, Linear, Jira, HubSpot, Zoom and 200+ more, so ingestion starts immediately.\nTurn scattered activ",
+          "checkedAt": "2027-01-02T11:40:24Z"
+        },
+        {
+          "companyId": "togai",
+          "status": "Failed",
+          "url": "https://www.togai.com/",
+          "summary": "Website redirected outside its company domain; review the source manually",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:24Z"
+        },
+        {
+          "companyId": "ui-flow",
+          "status": "Failed",
+          "url": "https://uiflow.com/",
+          "summary": "timed out",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:24Z"
+        },
+        {
+          "companyId": "zipstack",
+          "status": "No change",
+          "url": "https://unstract.com/",
+          "summary": "Readable page text matches the previous check; line ordering is ignored.",
+          "before": "",
+          "checkedAt": "2027-01-02T11:40:24Z"
+        }
+      ],
+      "nextIndex": 35,
+      "trigger": "Scheduled",
+      "peopleStatus": "Public website text only. Employee departures, new roles and new companies require a connected people-data provider and separate evidence."
+    },
+    {
       "id": "report-68fe8043-e8c6-4f36-af3e-6a66897b6874",
       "startedAt": "2026-12-31T12:36:03Z",
       "completedAt": "2026-12-31T12:36:17Z",
@@ -2036,300 +2327,17 @@
       "nextIndex": 35,
       "trigger": "Scheduled",
       "peopleStatus": "Public website text only. Employee departures, new roles and new companies require a connected people-data provider and separate evidence."
-    },
-    {
-      "id": "report-6fc634ca-d047-468c-8cba-8bf6da65f322",
-      "startedAt": "2026-12-17T11:09:34Z",
-      "completedAt": "2026-12-17T11:09:47Z",
-      "status": "Partial",
-      "results": [
-        {
-          "companyId": "composio",
-          "status": "Content changed",
-          "url": "https://composio.dev/blog",
-          "summary": "AllAI AgentsComposioEngineeringEvalsReleaseSecurityUpdates\nA Practical Guide to Evaluating Agent Traces\nJayesh Sharma·Nov 30",
-          "before": "AllAI AgentsComposioEngineeringReleaseSecurityUpdates\nWe raised $29M to build skills that evolve with your agents",
-          "checkedAt": "2026-12-17T11:09:34Z"
-        },
-        {
-          "companyId": "emergent",
-          "status": "No change",
-          "url": "https://emergent.sh/blog",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:34Z"
-        },
-        {
-          "companyId": "kula",
-          "status": "No change",
-          "url": "https://www.kula.ai/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:34Z"
-        },
-        {
-          "companyId": "confido",
-          "status": "No change",
-          "url": "https://www.confido.health/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:34Z"
-        },
-        {
-          "companyId": "runable",
-          "status": "No change",
-          "url": "https://runable.com/careers",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:34Z"
-        },
-        {
-          "companyId": "rapid-claims",
-          "status": "Content changed",
-          "url": "https://www.rapidclaims.ai/",
-          "summary": "Book a DemoCalculate your ROI",
-          "before": "Book a DemoGo live in weeks. Calculate your ROI",
-          "checkedAt": "2026-12-17T11:09:34Z"
-        },
-        {
-          "companyId": "bytebeam",
-          "status": "No change",
-          "url": "https://www.bytebeam.io/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:34Z"
-        },
-        {
-          "companyId": "spendflo",
-          "status": "No change",
-          "url": "https://www.spendflo.com/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:34Z"
-        },
-        {
-          "companyId": "thesys",
-          "status": "No change",
-          "url": "https://www.thesys.dev/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:34Z"
-        },
-        {
-          "companyId": "zipy",
-          "status": "No change",
-          "url": "https://www.zipy.ai/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:35Z"
-        },
-        {
-          "companyId": "scalekit",
-          "status": "No change",
-          "url": "https://www.scalekit.com/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:35Z"
-        },
-        {
-          "companyId": "spry-therapeutics",
-          "status": "Failed",
-          "url": "https://www.sprypt.com/",
-          "summary": "Website redirected outside its company domain; review the source manually",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:35Z"
-        },
-        {
-          "companyId": "wispr-flow",
-          "status": "Content changed",
-          "url": "https://wisprflow.ai/",
-          "summary": "Wispr Flow is now available on Linux.\nAvailable on Mac, Windows, Linux, iPhone, iPad, and Android\nFlow works anywhere you can type, with no plugins required. Syncs seamlessly across Mac, Windows, Linux, iPhone, iPad, and Android.\nYes, Wispr Flow has a robust free version. The free plan includes AI voice dictation that works anywhere you type on Mac, Windows, Linux, iPhone, iPad, and Android, with a weekly word limit. It also includes Wispr Notetaker with unlimited recording and access to your last 30 days of meetings. No credit card is required. To find the plan that best fits your needs, visit our pricing page.\nYes. Wispr Notetaker is Wispr Flow's AI notetaker and meeting assistant. It records on your Mac, Windows or Linux computer, iPhone, or iPad, then gives you a transcript with speakers named, a summary organized by topic, and next steps. It works on Zoom, Google Meet, Microsoft Teams, Slack huddles, and in-person meetings. Learn more on the Notetaker page.\nYes. One Wispr Flow subscription covers both the voice-to-text AI and Notetaker contained within the same app on Mac, Windows, Linux, iPhone, and iPad. Upgrade to Flow Pro for unlimited dictation and more Notetaker meetings",
-          "before": "Wispr Flow Notetaker is now available on iPhone and iPad.\nAvailable on Mac, Windows, iPhone, iPad, and Android\nFlow works anywhere you can type, with no plugins required. Syncs seamlessly across Mac, Windows, iPhone, iPad, and Android.\nYes, Wispr Flow has a robust free version. The free plan includes AI voice dictation that works anywhere you type on Mac, Windows, iPhone, iPad, and Android, with a weekly word limit. It also includes Wispr Notetaker with unlimited recording and access to your last 30 days of meetings. No credit card is required. To find the plan that best fits your needs, visit our pricing page.\nYes. Wispr Notetaker is Wispr Flow's AI notetaker and meeting assistant. It records on your Mac, Windows computer, iPhone, or iPad, then gives you a transcript with speakers named, a summary organized by topic, and next steps. It works on Zoom, Google Meet, Microsoft Teams, Slack huddles, and in-person meetings. Learn more on the Notetaker page.\nYes. One Wispr Flow subscription covers both the voice-to-text AI and Notetaker contained within the same app on Mac, Windows, iPhone, and iPad. Upgrade to Flow Pro for unlimited dictation and more Notetaker meetings, and Growth for ",
-          "checkedAt": "2026-12-17T11:09:35Z"
-        },
-        {
-          "companyId": "metaforms",
-          "status": "No change",
-          "url": "https://www.metaforms.ai/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:35Z"
-        },
-        {
-          "companyId": "protecto",
-          "status": "No change",
-          "url": "https://www.protecto.ai/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:35Z"
-        },
-        {
-          "companyId": "securden",
-          "status": "No change",
-          "url": "https://www.securden.com/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:35Z"
-        },
-        {
-          "companyId": "revenue-hero",
-          "status": "Content changed",
-          "url": "https://www.revenuehero.io/",
-          "summary": "Text was removed; no new text was added.",
-          "before": "Hours to a few days",
-          "checkedAt": "2026-12-17T11:09:35Z"
-        },
-        {
-          "companyId": "hunar",
-          "status": "No change",
-          "url": "https://hunar.ai/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:35Z"
-        },
-        {
-          "companyId": "hivel",
-          "status": "No change",
-          "url": "https://www.hivel.ai/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:35Z"
-        },
-        {
-          "companyId": "rocket",
-          "status": "No change",
-          "url": "https://www.rocket.new/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:35Z"
-        },
-        {
-          "companyId": "architect-labs",
-          "status": "Failed",
-          "url": "https://architectchips.com/",
-          "summary": "No readable public page text; the source may require JavaScript or sign-in",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:35Z"
-        },
-        {
-          "companyId": "capitol",
-          "status": "No change",
-          "url": "https://www.capitol.ai/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:36Z"
-        },
-        {
-          "companyId": "chaotix-ai",
-          "status": "No change",
-          "url": "https://chaotix.ai/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:36Z"
-        },
-        {
-          "companyId": "coreworks",
-          "status": "Failed",
-          "url": "https://www.coreworks.ai/",
-          "summary": "Website redirected outside its company domain; review the source manually",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:36Z"
-        },
-        {
-          "companyId": "dreamteam",
-          "status": "Failed",
-          "url": "https://dreamteam.co/",
-          "summary": "Website redirected outside its company domain; review the source manually",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:36Z"
-        },
-        {
-          "companyId": "gibran",
-          "status": "No change",
-          "url": "https://gibran.ai/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:36Z"
-        },
-        {
-          "companyId": "jhana",
-          "status": "No change",
-          "url": "https://jhana.ai/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:36Z"
-        },
-        {
-          "companyId": "nex",
-          "status": "No change",
-          "url": "https://nex.ai/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:36Z"
-        },
-        {
-          "companyId": "optexity",
-          "status": "No change",
-          "url": "https://optexity.com/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:36Z"
-        },
-        {
-          "companyId": "presentations-ai",
-          "status": "No change",
-          "url": "https://www.presentations.ai/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:37Z"
-        },
-        {
-          "companyId": "privado",
-          "status": "No change",
-          "url": "https://www.privado.ai/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:37Z"
-        },
-        {
-          "companyId": "sentra",
-          "status": "Content changed",
-          "url": "https://www.sentra.app/",
-          "summary": "Customer storyHow Lenskart found $860K its reports missed→\nThe AI that knows your company, understands it, and acts before anyone asks.\nSentra is proactive memory. It understands every system, call and conversation, brings each person the revenue, spend and risk hiding between them, and fixes it once they say yes.\nBook a demoTake the 2-minute tour\nConnect on Monday. See what it found by Friday.\nHomeMBDOShared with 2\nOvernight: 1.2M changes across 214 systems\nGood morning, Sarah.\nAsk Sentra anything, or give it a job\nZendesknow4 Sev-1 tickets open for 12 days\nWhatsApp · Raj, Initech2mWe're reviewing alternatives before the renewal\n01RemembersEvery system, call and conversation\n02UnderstandsHow the facts connect across teams\n03Speaks firstTo the right person, before anyone asks\n04ActsOnce someone says yes\nExplore it yourself→\nThe money nobody thought to ask about. In every system you already run.\nClose the revenue your own systems are blocking. Sentra joins ERP, CRM, HR and email to find deals stuck between teams.\nSituation · raised unaskedA $1.8M expansion can't book$1.8Mexpansion unblocked\nSAP S/4HANA · Credit mgmt · 40021Umbrella Corp on credit block since Sep 3, nothing overdue\nS",
-          "before": "forget. But Sentra\nSentra is the managed organization memory: every meeting, message, document, line of code, and deal compiled into permissioned context for your teams and AI agents.\nBuilt from years of research at MIT and Caltech\nYour knowledge is scattered among ten tools. And no human or agent can reason across them.\nHumans can't connect the dots.\nDecisions are made in a meeting, changed in a Slack thread, and lost by Friday. When context lives in silos, the smartest people waste hours hunting for the why behind the what.\nAI can't reason across tools.\nStandard AI can retrieve a document, but it can't follow a decision from a Zoom call to a Slack thread to a Jira ticket, creating hallucinations and half-answers.\nAnd you pay the coordination tax.\nAI agents re-read massive chunks of your company on every prompt just to try and find context, creating token bloat.\nSentra listens to how your company actually works, across meetings, Slack, email, code, and deals, and captures it as it happens.\nAcross every team and tool.\nAuthorize sources at the admin level for Slack, Gmail, Drive, GitHub, Linear, Jira, HubSpot, Zoom and 200+ more, so ingestion starts immediately.\nTurn scattered activ",
-          "checkedAt": "2026-12-17T11:09:37Z"
-        },
-        {
-          "companyId": "togai",
-          "status": "Failed",
-          "url": "https://www.togai.com/",
-          "summary": "Website redirected outside its company domain; review the source manually",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:37Z"
-        },
-        {
-          "companyId": "ui-flow",
-          "status": "Failed",
-          "url": "https://uiflow.com/",
-          "summary": "timed out",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:37Z"
-        },
-        {
-          "companyId": "zipstack",
-          "status": "No change",
-          "url": "https://unstract.com/",
-          "summary": "Readable page text matches the previous check; line ordering is ignored.",
-          "before": "",
-          "checkedAt": "2026-12-17T11:09:37Z"
-        }
-      ],
-      "nextIndex": 35,
-      "trigger": "Scheduled",
-      "peopleStatus": "Public website text only. Employee departures, new roles and new companies require a connected people-data provider and separate evidence."
     }
   ],
   "notices": [
+    {
+      "id": "notice-report-d9779de2-9b88-4434-a8be-e414fba015d5",
+      "title": "4 portfolio website changes to review",
+      "detail": "29/35 company websites checked. 6 sources unavailable. Public website changes do not establish employee moves.",
+      "reportId": "report-d9779de2-9b88-4434-a8be-e414fba015d5",
+      "read": false,
+      "createdAt": "2027-01-02T11:40:34Z"
+    },
     {
       "id": "notice-report-68fe8043-e8c6-4f36-af3e-6a66897b6874",
       "title": "2 portfolio website changes to review",
@@ -2481,14 +2489,6 @@
       "reportId": "report-d5eddd81-ef1e-4222-8255-de46e938cd2d",
       "read": false,
       "createdAt": "2026-11-22T12:45:52Z"
-    },
-    {
-      "id": "notice-report-5403e131-b44e-4489-b53e-89c367dff4ee",
-      "title": "4 portfolio website changes to review",
-      "detail": "29/35 company websites checked. 6 sources unavailable. Public website changes do not establish employee moves.",
-      "reportId": "report-5403e131-b44e-4489-b53e-89c367dff4ee",
-      "read": false,
-      "createdAt": "2026-11-20T13:24:54Z"
     }
   ],
   "settings": {
@@ -2496,5 +2496,5 @@
     "frequencyDays": 2,
     "schedulerRegistered": true
   },
-  "generatedAt": "2026-12-31T12:36:17Z"
+  "generatedAt": "2027-01-02T11:40:34Z"
 }
